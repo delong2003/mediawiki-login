@@ -1,0 +1,25 @@
+# Configuration files with sensitive data
+config/mediawiki-config.sh
+
+# Temporary files
+/tmp/mediawiki-*
+/mediawiki-*.txt
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules
+node_modules/
+
+# Build artifacts
+dist/
+build/
